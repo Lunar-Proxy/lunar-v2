@@ -8,6 +8,7 @@
 
 # Archived
 Lunar v2 was deprecated. Switch to [lunar v3](https://github.com/lunar-proxy/lunar-v3) for the latest features
+
 #
 
 **Lunar v2** is a feature-packed, modern, browser-inspired tabbed web proxy designed to bypass censorship while maintaining a familiar, browser-like experience.
